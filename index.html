@@ -13,16 +13,15 @@
 
   <style>
     :root {
-      /* Himalayan Roorkee Nocturne & Temple Brass Palette */
       --bg-obsidian: #06080C;
-      --bg-himalayan-slate: #0B0F17;
+      --bg-slate: #0B0F17;
       --bg-elevated: #111722;
       --bg-card-hover: #161E2C;
       --gold-primary: #D4AF37;
       --gold-light: #F3D982;
       --gold-deep: #9C781C;
-      --alpine-mist: #CBD5E1;
-      --alpine-frost: #F8FAFC;
+      --mist-light: #CBD5E1;
+      --frost-white: #F8FAFC;
       --text-silver: #94A3B8;
       --text-muted: #64748B;
       --border-hairline: rgba(203, 213, 225, 0.1);
@@ -43,7 +42,7 @@
 
     html {
       background-color: var(--bg-obsidian);
-      color: var(--alpine-frost);
+      color: var(--frost-white);
       font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
       overflow-x: hidden;
     }
@@ -101,7 +100,7 @@
       font-size: 0.72rem;
       letter-spacing: 0.16em;
       text-transform: uppercase;
-      color: var(--alpine-mist);
+      color: var(--mist-light);
     }
 
     .demo-pill {
@@ -193,7 +192,7 @@
       font-weight: 600;
       text-transform: uppercase;
       letter-spacing: 0.11em;
-      color: var(--alpine-mist);
+      color: var(--mist-light);
       position: relative;
       padding: 6px 0;
       transition: color 0.3s ease;
@@ -245,7 +244,7 @@
       display: none;
       background: none;
       border: 1px solid var(--border-hairline);
-      color: var(--alpine-frost);
+      color: var(--frost-white);
       width: 44px;
       height: 44px;
       border-radius: var(--radius-sm);
@@ -285,7 +284,7 @@
       font-family: 'Space Grotesk', sans-serif;
       font-size: 1.25rem;
       font-weight: 600;
-      color: var(--alpine-frost);
+      color: var(--frost-white);
       display: block;
       border-bottom: 1px solid var(--border-hairline);
       padding-bottom: 10px;
@@ -329,7 +328,7 @@
       gap: 10px;
       padding: 16px 26px;
       background: rgba(255, 255, 255, 0.03);
-      color: var(--alpine-frost);
+      color: var(--frost-white);
       font-weight: 600;
       font-size: 0.86rem;
       letter-spacing: 0.09em;
@@ -369,7 +368,7 @@
       box-shadow: 0 20px 44px rgba(212, 175, 55, 0.48);
     }
 
-    /* ==================== HERO SECTION (Himalayan Roorkee Vibe) ==================== */
+    /* ==================== HERO SECTION ==================== */
     .hero {
       position: relative;
       min-height: 100vh;
@@ -408,14 +407,13 @@
         linear-gradient(180deg, rgba(6, 8, 12, 0.55) 0%, transparent 40%, #06080C 100%);
     }
 
-    /* Subtle Himalayan Shivalik Mountain Ridge Silhouette at Bottom of Hero */
-    .himalayan-ridge {
+    .hero-ridge-accent {
       position: absolute;
       bottom: -1px;
       left: 0;
       right: 0;
       width: 100%;
-      height: 110px;
+      height: 105px;
       z-index: 2;
       pointer-events: none;
     }
@@ -457,7 +455,7 @@
       line-height: 1.08;
       letter-spacing: 0.04em;
       margin-bottom: 16px;
-      color: var(--alpine-frost);
+      color: var(--frost-white);
     }
 
     .hero h1 span {
@@ -470,7 +468,7 @@
     .hero-tagline {
       font-size: clamp(1.04rem, 2vw, 1.3rem);
       font-weight: 400;
-      color: var(--alpine-mist);
+      color: var(--mist-light);
       margin-bottom: 22px;
       max-width: 660px;
     }
@@ -486,7 +484,7 @@
       border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
       margin-bottom: 34px;
       font-size: 0.84rem;
-      color: var(--alpine-mist);
+      color: var(--mist-light);
     }
 
     .hero-policy-strip strong {
@@ -532,7 +530,7 @@
     }
 
     .section-slate {
-      background: var(--bg-himalayan-slate);
+      background: var(--bg-slate);
       border-top: 1px solid var(--border-hairline);
       border-bottom: 1px solid var(--border-hairline);
     }
@@ -557,7 +555,7 @@
       font-size: clamp(1.95rem, 4vw, 3.05rem);
       font-weight: 700;
       line-height: 1.12;
-      color: var(--alpine-frost);
+      color: var(--frost-white);
     }
 
     .section-desc {
@@ -638,12 +636,12 @@
       font-size: 1.6rem;
       font-weight: 700;
       margin-bottom: 10px;
-      color: var(--alpine-frost);
+      color: var(--frost-white);
     }
 
     .card-overlay-content p {
       font-size: 0.92rem;
-      color: var(--alpine-mist);
+      color: var(--mist-light);
       margin-bottom: 20px;
       line-height: 1.62;
     }
@@ -718,7 +716,7 @@
     .brochure-card h3 {
       font-size: 1.45rem;
       margin-bottom: 10px;
-      color: var(--alpine-frost);
+      color: var(--frost-white);
     }
 
     .brochure-card > div > p {
@@ -738,7 +736,7 @@
       border-top: 1px solid var(--border-hairline);
       border-bottom: 1px solid var(--border-hairline);
       font-size: 0.86rem;
-      color: var(--alpine-mist);
+      color: var(--mist-light);
     }
 
     .brochure-highlights li {
@@ -778,7 +776,6 @@
       filter: brightness(1.08);
     }
 
-    /* Full 20-Module Matrix Strip */
     .syllabus-strip {
       background: var(--bg-elevated);
       border: 1px solid var(--border-hairline);
@@ -861,7 +858,7 @@
     .brochure-close-btn {
       background: rgba(255, 255, 255, 0.06);
       border: 1px solid var(--border-hairline);
-      color: var(--alpine-frost);
+      color: var(--frost-white);
       padding: 8px 14px;
       border-radius: var(--radius-sm);
       cursor: pointer;
@@ -875,7 +872,7 @@
       margin: 20px 0 28px;
       list-style: none;
       font-size: 0.88rem;
-      color: var(--alpine-mist);
+      color: var(--mist-light);
     }
 
     .brochure-module-list li {
@@ -929,7 +926,7 @@
       display: block;
       font-family: 'Plus Jakarta Sans', sans-serif;
       font-size: 0.84rem;
-      color: var(--alpine-mist);
+      color: var(--mist-light);
       margin-top: 4px;
     }
 
@@ -972,7 +969,7 @@
       border: 1px solid var(--border-hairline);
       border-radius: 999px;
       font-size: 0.78rem;
-      color: var(--alpine-mist);
+      color: var(--mist-light);
     }
 
     /* ==================== ARTIST SPOTLIGHT ==================== */
@@ -1041,7 +1038,7 @@
       gap: 10px;
       font-size: 0.88rem;
       font-weight: 500;
-      color: var(--alpine-frost);
+      color: var(--frost-white);
     }
 
     .spec-item::before {
@@ -1139,7 +1136,7 @@
     .gallery-card-meta h4 {
       font-size: 1.2rem;
       font-weight: 600;
-      color: var(--alpine-frost);
+      color: var(--frost-white);
       margin-bottom: 4px;
     }
 
@@ -1213,7 +1210,7 @@
       right: 0;
       background: none;
       border: 1px solid var(--border-hairline);
-      color: var(--alpine-frost);
+      color: var(--frost-white);
       padding: 8px 16px;
       border-radius: var(--radius-sm);
       cursor: pointer;
@@ -1263,7 +1260,7 @@
       background: rgba(255, 255, 255, 0.03);
       border: 1px solid var(--border-hairline);
       border-radius: var(--radius-sm);
-      color: var(--alpine-frost);
+      color: var(--frost-white);
       text-align: left;
       cursor: pointer;
       transition: all 0.25s ease;
@@ -1313,7 +1310,7 @@
 
     .preset-chip:hover {
       border-color: var(--gold-primary);
-      color: var(--alpine-frost);
+      color: var(--frost-white);
     }
 
     .calc-select {
@@ -1322,7 +1319,7 @@
       background: #070A10;
       border: 1px solid var(--border-hairline);
       border-radius: var(--radius-sm);
-      color: var(--alpine-frost);
+      color: var(--frost-white);
       font-family: inherit;
       font-size: 0.95rem;
     }
@@ -1357,7 +1354,7 @@
       font-family: 'Space Grotesk', sans-serif;
       font-size: clamp(2.2rem, 3.8vw, 3.1rem);
       font-weight: 700;
-      color: var(--alpine-frost);
+      color: var(--frost-white);
       line-height: 1.1;
       margin: 8px 0 12px;
     }
@@ -1381,7 +1378,7 @@
     }
 
     .estimate-meta-list strong {
-      color: var(--alpine-frost);
+      color: var(--frost-white);
     }
 
     /* ==================== AFTERCARE PROTOCOL ==================== */
@@ -1435,7 +1432,7 @@
     .care-step-card h4 {
       font-size: 1.05rem;
       margin-bottom: 8px;
-      color: var(--alpine-frost);
+      color: var(--frost-white);
     }
 
     .care-step-card p {
@@ -1466,7 +1463,7 @@
       font-family: 'Space Grotesk', sans-serif;
       font-size: 1.15rem;
       font-weight: 700;
-      color: var(--alpine-frost);
+      color: var(--frost-white);
       margin-bottom: 24px;
     }
 
@@ -1488,7 +1485,7 @@
 
     .review-quote-card p {
       font-size: 0.88rem;
-      color: var(--alpine-mist);
+      color: var(--mist-light);
       margin-bottom: 12px;
       font-style: italic;
     }
@@ -1511,7 +1508,7 @@
     .feedback-prompt-box h3 {
       font-size: 1.5rem;
       margin-bottom: 22px;
-      color: var(--alpine-frost);
+      color: var(--frost-white);
     }
 
     /* ==================== ENQUIRY & BOOKING FORM SECTION ==================== */
@@ -1547,7 +1544,7 @@
 
     .contact-item p, .contact-item a {
       font-size: 0.96rem;
-      color: var(--alpine-frost);
+      color: var(--frost-white);
       line-height: 1.6;
     }
 
@@ -1585,7 +1582,7 @@
       background: #070A10;
       border: 1px solid var(--border-hairline);
       border-radius: var(--radius-sm);
-      color: var(--alpine-frost);
+      color: var(--frost-white);
       font-family: inherit;
       font-size: 0.94rem;
       transition: border-color 0.3s ease;
@@ -1635,7 +1632,7 @@
       font-size: 0.74rem;
       letter-spacing: 0.14em;
       text-transform: uppercase;
-      color: var(--alpine-mist);
+      color: var(--mist-light);
     }
 
     .inkveda-credit-badge .demo-tag {
@@ -1772,7 +1769,7 @@
         </svg>
         <div class="brand-text-wrap">
           <span class="brand-title">AANKHLEXENDEORI</span>
-          <span class="brand-sub">Roorkee • Himalayas</span>
+          <span class="brand-sub">Roorkee • Uttarakhand</span>
         </div>
       </a>
 
@@ -1828,7 +1825,7 @@
     <div class="container hero-content">
       <div class="hero-eyebrow">
         <span class="dot"></span>
-        <span>Himalayan Foothills • Roorkee Cantonment, Uttarakhand</span>
+        <span>Roorkee Cantonment, Uttarakhand • By Prior Appointment</span>
       </div>
 
       <h1>
@@ -1837,13 +1834,13 @@
       </h1>
 
       <p class="hero-tagline">
-        Bespoke custom tattoo masterpieces, medical-grade body piercings, and professional tattoo education led by Celebrity Tattoo Artist <strong>Laxman Singh Kathait</strong> in the serene foothills of Roorkee.
+        Bespoke custom tattoo masterpieces, medical-grade body piercings, and professional tattoo education led by Celebrity Tattoo Artist <strong>Laxman Singh Kathait</strong> in Roorkee.
       </p>
 
       <div class="hero-policy-strip">
         <span><strong>Strict Booking Policy:</strong> Limited Seats • Book Before Visiting</span>
         <span><strong>Transparent Policy:</strong> No Bargaining • Fix Price</span>
-        <span><strong>Hygiene Standard:</strong> 100% Brand-New Sterile Needles</span>
+        <span><strong>Hygiene Standard:</strong> Brand-New Sealed Needles</span>
       </div>
 
       <div class="hero-cta-group">
@@ -1862,8 +1859,8 @@
           <p>Google Client Rating</p>
         </div>
         <div class="metric-item">
-          <h4>100%</h4>
-          <p>Fresh Sealed Needles</p>
+          <h4>SEALED</h4>
+          <p>Fresh Sterile Needles</p>
         </div>
         <div class="metric-item">
           <h4>24 HRS</h4>
@@ -1876,8 +1873,8 @@
       </div>
     </div>
 
-    <!-- Subtle Himalayan Shivalik Mountain Ridge Silhouette -->
-    <svg class="himalayan-ridge" viewBox="0 0 1440 120" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Subtle Architectural Silhouette Divider -->
+    <svg class="hero-ridge-accent" viewBox="0 0 1440 120" preserveAspectRatio="none" fill="none" xmlns="http://www.w3.org/2000/svg">
       <path d="M0 120V82L135 45L260 72L420 26L590 68L760 18L940 62L1110 30L1285 68L1440 38V120H0Z" fill="#0B0F17" fill-opacity="0.72"/>
       <path d="M0 120V94L190 66L370 88L560 46L750 84L960 42L1160 80L1320 58L1440 76V120H0Z" fill="#0B0F17"/>
     </svg>
@@ -1946,10 +1943,10 @@
       </div>
 
       <div>
-        <span class="section-kicker">Himalayan Cantonment Sanctuary</span>
+        <span class="section-kicker">Roorkee Cantonment Sanctuary</span>
         <h2 class="section-title" style="margin: 10px 0 18px;">Built On Discipline, Hygiene & Exact Appointments.</h2>
         <p class="section-desc">
-          Nestled in the calm, tree-lined Cantonment Area of Durga Puram Colony, Dogra Line, Roorkee, <strong>Aankhlexendeori Tattoo</strong> operates as a serene home-terrace studio framed by fresh Himalayan air and zero street-level chaos. Every session is strictly scheduled so your skin receives undivided focus, surgical sterilization, and deep-hold ink permanence.
+          Situated in the calm, tree-lined Cantonment Area of Durga Puram Colony, Dogra Line, Roorkee, <strong>Aankhlexendeori Tattoo</strong> operates as a serene home-terrace studio designed for quiet focus and zero street-level chaos. Every session is strictly scheduled so your skin receives undivided attention, surgical sterilization, and deep-hold ink permanence.
         </p>
 
         <div class="rules-grid">
@@ -1962,8 +1959,8 @@
             <p>Transparent, standardized studio pricing based on artwork size and detail—zero hidden surprises.</p>
           </div>
           <div class="rule-card">
-            <h4>100% Brand-New Needles</h4>
-            <p>Unsealed in front of you for every single tattoo and body piercing procedure to guarantee total safety.</p>
+            <h4>Brand-New Sealed Needles</h4>
+            <p>Unsealed in front of you for every single tattoo and body piercing procedure to maintain strict hygiene.</p>
           </div>
           <div class="rule-card">
             <h4>Point-On-Time Schedule</h4>
@@ -2030,7 +2027,7 @@
         <span class="section-kicker">Curated Studio Portfolio</span>
         <h2 class="section-title">Permanent Artistry In High Contrast.</h2>
         <p class="section-desc">
-          Explore custom realism sleeves, full-body anatomical art, sacred Devanagari calligraphy, Himalayan spiritual geometry, and sterile piercings crafted in Roorkee. Tap any artwork card for full-screen detail.
+          Explore custom realism sleeves, full-body anatomical art, sacred Devanagari calligraphy, fine dotwork geometry, and sterile piercings crafted in Roorkee. Tap any artwork card for full-screen detail.
         </p>
       </div>
 
@@ -2083,13 +2080,13 @@
         </div>
 
         <!-- Card 4 -->
-        <div class="gallery-card span-4" data-category="script" data-title="Himalayan Peaks & Sacred Dotwork Mandala" data-sub="Garhwal Mountain & Stipple Geometry • Upper Arm • Custom Design">
-          <img src="https://images.unsplash.com/photo-1614036417651-efe5912149d8?auto=format&fit=crop&w=900&q=85" alt="Himalayan Geometric Mandala Tattoo" />
+        <div class="gallery-card span-4" data-category="script" data-title="Sacred Geometry & Dotwork Mandala" data-sub="Precision Stipple & Sacred Geometry • Upper Arm • Custom Design">
+          <img src="https://images.unsplash.com/photo-1614036417651-efe5912149d8?auto=format&fit=crop&w=900&q=85" alt="Sacred Geometric Mandala Tattoo" />
           <div class="gallery-card-meta">
             <div>
-              <span class="gallery-caption-kicker">Himalayan Motif • Stippling</span>
-              <h4>Garhwal Ridge & Sacred Geometry</h4>
-              <p class="gallery-caption-sub">Inspired by Uttarakhand’s mountain silhouettes with whip-shaded depth.</p>
+              <span class="gallery-caption-kicker">Sacred Geometry • Stippling</span>
+              <h4>Sacred Dotwork & Mandala Geometry</h4>
+              <p class="gallery-caption-sub">Intricate symmetrical dotwork crafted with crisp needle control and whip-shaded depth.</p>
             </div>
             <div class="zoom-pill">+</div>
           </div>
@@ -2141,7 +2138,7 @@
             <div>
               <span class="gallery-caption-kicker">Cover-Up Mastery • Custom</span>
               <h4>Precision Cover-Up Transformation</h4>
-              <p class="gallery-caption-sub">Strategic dark-value layering that completely conceals faded or unwanted ink.</p>
+              <p class="gallery-caption-sub">Strategic dark-value layering that transforms faded or unwanted ink.</p>
             </div>
             <div class="zoom-pill">+</div>
           </div>
@@ -2317,7 +2314,7 @@
         <button type="button" class="brochure-close-btn no-print" id="closeBrochureModal">Close ✕</button>
       </div>
 
-      <p id="modalBrochureDesc" style="font-size:0.94rem; color:var(--alpine-mist); line-height:1.7;"></p>
+      <p id="modalBrochureDesc" style="font-size:0.94rem; color:var(--mist-light); line-height:1.7;"></p>
 
       <h4 style="margin-top:22px; font-size:0.82rem; text-transform:uppercase; letter-spacing:0.14em; color:var(--gold-light);">
         Included Training Modules & Practicals
@@ -2439,7 +2436,7 @@
         <span class="section-kicker">Better Care, Better Tattoo</span>
         <h2 class="section-title">Official Studio Aftercare Protocol.</h2>
         <p class="section-desc">
-          Follow Laxman Singh Kathait’s 6-step healing protocol to ensure crisp pigment retention and safe recovery.
+          Follow Laxman Singh Kathait’s 6-step healing protocol to support crisp pigment retention and safe recovery.
         </p>
       </div>
 
